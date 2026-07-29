@@ -1,0 +1,114 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+  background: transparent;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(168, 85, 247, 0.12) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.1rem;
+  padding: 0 1.5rem;
+  max-width: 720px;
+}
+
+.eyebrow {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #c084fc;
+  text-shadow: 0 0 18px rgba(192, 132, 252, 0.5);
+  font-weight: 600;
+}
+
+.headline {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1.08;
+  background: linear-gradient(135deg, #d8b4fe 30%, #a855f7 80%, #7c3aed 100%);
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 7s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: -250% center;
+  }
+}
+
+.subline {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1rem, 2.6vw, 1.35rem);
+  color: #a78bfa;
+  font-weight: 300;
+}
+
+.cta {
+  margin-top: 1.4rem;
+  padding: 0.95rem 2.4rem;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #050505;
+  background: linear-gradient(135deg, #D4AF37 0%, #ff6b9e 100%);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.45), 0 0 60px rgba(255, 107, 158, 0.25);
+  transition: box-shadow 0.4s;
+  font-weight: 700;
+}
+
+.cta:hover {
+  box-shadow: 0 0 45px rgba(212, 175, 55, 0.65), 0 0 90px rgba(255, 107, 158, 0.4);
+}
+
+.scrollHint {
+  position: absolute;
+  bottom: 2.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: 22px;
+  height: 36px;
+  border: 1.5px solid rgba(168, 85, 247, 0.3);
+  border-radius: 999px;
+  display: flex;
+  justify-content: center;
+  padding-top: 6px;
+}
+
+.scrollHint span {
+  display: block;
+  width: 4px;
+  height: 8px;
+  border-radius: 999px;
+  background: #a855f7;
+}
+
+@media (max-width: 560px) {
+  .hero {
+    min-height: 100dvh;
+  }
+}

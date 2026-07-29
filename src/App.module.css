@@ -1,0 +1,14 @@
+.appContainer {
+  position: relative;
+  min-height: 100vh;
+  background: transparent;
+  color: #ffffff;
+  overflow-x: hidden;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  z-index: 1;
+}
+
+.contentWrapper {
+  position: relative;
+  z-index: 2;
+}

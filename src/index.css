@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root{
+  --black:#050505;
+  --gold:#D4AF37;
+  --pink:#ff5fa2;
+  --white:#ffffff;
+
+  --c-gold: #D4AF37;
+  --c-gold-soft: #e0b854;
+  --c-rose: #a855f7;
+  --c-rose-soft: #c084fc;
+  --c-white-dim: #e8e0e6;
+  --c-white-faint: #a8a0a6;
+  --c-black: #050505;
+
+  --font-display: 'Great Vibes', cursive;
+  --font-script: 'Great Vibes', cursive;
+  --font-label: 'Poppins', sans-serif;
+
+  --grad-text-shine: linear-gradient(135deg, #ffffff 30%, #a855f7 80%, #c084fc 100%);
+  --grad-gold-rose: linear-gradient(135deg, #D4AF37 0%, #a855f7 100%);
+
+  --glass-bg-strong: rgba(255, 255, 255, 0.04);
+  --glass-blur: 16px;
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-rose: rgba(255, 107, 158, 0.15);
+
+  --radius-l: 24px;
+  --container-w: min(1100px, 92vw);
+
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Poppins,sans-serif;
+  background:#0d001a;
+  color:white;
+  overflow-x:hidden;
+}
+
+a{
+  color:white;
+  text-decoration:none;
+}
+
+button{
+  cursor:pointer;
+  border:none;
+}
